@@ -65,4 +65,4 @@ hl.config({ general = { col = {
 
 ## Credits
 
-Wallpapers are *Dune* (2021) and *Dune: Part Two* stills gathered from [Wallhaven](https://wallhaven.cc); film imagery remains © Warner Bros. / Legendary Pictures.
+Wallpapers are *Dune* (2021) and *Dune: Part Two* stills gathered from [Wallhaven](https://wallhaven.cc); film imagery remains © Warner Bros. / Legendary Pictures and is not covered by the theme's MIT license. Theme files (colors, configs, docs) are MIT-licensed — see [LICENSE](LICENSE).
