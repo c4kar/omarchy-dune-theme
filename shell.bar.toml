@@ -1,0 +1,8 @@
+[bar]
+background       = "#1a120b"
+background-alpha = 1.0
+text             = "#e6d5b8"
+active           = "#c94b2e"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 30
